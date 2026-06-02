@@ -1,0 +1,6 @@
+{
+  "name": "РемСпецСтрой",
+  "description": "Комплексное проектирование и строительство промышленных объектов",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
